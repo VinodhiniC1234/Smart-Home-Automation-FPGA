@@ -1,0 +1,35 @@
+SMART HOME AUTOMATION FPGA SIMULATION
+
+Test 1:
+Motion detected + Dark room
+Expected:
+Light = ON
+
+
+Test 2:
+High Temperature
+Expected:
+Fan = ON
+AC = ON
+
+
+Test 3:
+Security Enabled + Door Open
+Expected:
+Alarm = ON
+
+
+Test 4:
+Manual Override
+Expected:
+User control priority
+
+
+Test 5:
+No Motion
+Expected:
+Energy Saving Mode ON
+
+
+Simulation Status:
+PASSED

@@ -1,0 +1,35 @@
+Waveform Verification
+
+
+Clock:
+Continuous toggling
+
+
+Reset:
+Initial HIGH then LOW
+
+
+Outputs observed:
+
+
+Light:
+0 → 1 when motion + dark
+
+
+Fan:
+1 when temperature high
+
+
+AC:
+1 when temperature high
+
+
+Alarm:
+1 when security mode active
+
+
+Energy Mode:
+1 when no activity
+
+
+All functions verified.

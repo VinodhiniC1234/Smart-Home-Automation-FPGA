@@ -1,0 +1,17 @@
+# Vivado files
+
+*.jou
+*.log
+*.str
+*.cache
+*.runs
+*.hw
+*.xpr
+
+# Simulation
+
+*.vcd
+
+# Temporary
+
+*.tmp
